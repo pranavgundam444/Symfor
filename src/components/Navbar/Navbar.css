@@ -1,0 +1,16 @@
+.nav-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.heading {
+    margin-right: 450px;
+}
+.lists {
+    margin-left: 450px
+}
+
+.icon {
+    padding-right: 10px;
+}

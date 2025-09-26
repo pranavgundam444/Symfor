@@ -1,0 +1,46 @@
+.card {
+    width: 98%;
+    height: 40%;
+    margin: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: rgb(225, 240, 250);
+    border-radius: 20px;
+
+}
+
+.chicken-img {
+    height: 250px;
+    width: 300px
+}
+
+.timer {
+    border-radius: 15px;
+    margin-right: 20px;
+    background-color: lightgray;
+    width: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 120px;
+    height: 40px;
+    padding: 10px;
+    margin-left: 90px;
+}
+
+.items {
+    display: flex;
+    margin-bottom: 40px;
+}
+.bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 25px
+}
+
+.head {
+    font-size: 20px;
+}
